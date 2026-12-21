@@ -1,29 +1,26 @@
-# 🎬 AI Movie Recommendation System
+# AI Movie Recommendation System
 
-A content-based movie recommendation system built using Python, Machine Learning and Streamlit.
+A Streamlit app that recommends five similar movies using cosine similarity and displays posters from TMDB.
 
 ## Features
-- Movie recommendations based on similarity
-- Interactive Streamlit interface
-- Top 5 similar movie suggestions
+- Movie selection and top 5 recommendations
+- Similarity based on movie overviews and genres
+- Movie posters through the TMDB API
 
-## Technologies Used
-- Python
-- Pandas
-- Scikit-learn
-- Streamlit
-- Cosine Similarity
-- CountVectorizer
+## Setup
 
-## Dataset
-TMDB 5000 Movie Dataset
+1. Download the TMDB 5000 Movie Dataset.
+2. Place `tmdb_5000_movies.csv` in the project root.
+3. Install the dependencies:
 
-Place `tmdb_5000_movies.csv` in the project root directory.
+   pip install -r requirements.txt
 
-## Installation
+4. Create a `.env` file in the project root and add your TMDB v4 Read Access Token:
 
-pip install -r requirements.txt
+   TMDB_READ_ACCESS_TOKEN=your_token_here
 
-## Run the Project
+5. Start the app:
 
-streamlit run app.py
+   python -m streamlit run app.py
+
+Keep your `.env` file private. Do not upload your token to GitHub.
